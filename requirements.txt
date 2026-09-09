@@ -1,0 +1,11 @@
+tensorflow-cpu>=2.16,<3
+keras-tuner>=1.4
+tensorboard
+numpy
+pandas
+opencv-python-headless
+scikit-learn
+matplotlib
+seaborn
+jupyter
+nbformat

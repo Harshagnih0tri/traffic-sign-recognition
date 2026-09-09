@@ -1,0 +1,10 @@
+{
+  "filters_1": 64,
+  "kernel_size_1": 5,
+  "activation_1": "relu",
+  "dropout_1": 0.30000000000000004,
+  "filters_2": 128,
+  "dense_units": 512,
+  "dropout_2": 0.4,
+  "learning_rate": 0.0007665147061365762
+}

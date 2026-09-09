@@ -1,0 +1,18 @@
+{
+  "hyperparameters": {
+    "filters_1": 64,
+    "kernel_size_1": 5,
+    "activation_1": "relu",
+    "dropout_1": 0.30000000000000004,
+    "filters_2": 128,
+    "dense_units": 512,
+    "dropout_2": 0.4,
+    "learning_rate": 0.0007665147061365762
+  },
+  "epochs_run": 16,
+  "batch_size": 128,
+  "train_time_seconds": 979.4,
+  "test_loss": 0.20409005880355835,
+  "test_accuracy": 0.9615993499755859,
+  "final_val_accuracy": 0.9941341280937195
+}
