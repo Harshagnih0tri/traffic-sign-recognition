@@ -52,17 +52,16 @@ python scripts/predict.py --random 5    # try it on a few random images
 
 ## Results
 
-See `models/training_summary.json` after training for the exact numbers from a
-given run (hyperparameters found by the tuner, epochs actually trained before
-early stopping kicked in, and final test accuracy/loss). On the held-out GTSRB
-test set this consistently lands in the 95-98% accuracy range.
+| Metric | Score |
+|---|---|
+| Accuracy on the official test set (12,630 images) | **96.16%** |
+| Weakest class: Pedestrians | F1 0.48, on 60 test images |
 
-The dataset itself is real-world messy - inconsistent image sizes, lighting,
-blur, and a genuinely imbalanced class distribution (the rarest sign class has
-roughly a tenth of the training images the most common one does) - so the
-evaluation looks at per-class precision/recall rather than trusting a single
-accuracy number. `scripts/evaluate.py` prints the worst-performing classes,
-which are consistently the ones with the least training data.
+One average hides the weak spots, so check the per-class scores in [`outputs/classification_report.json`](outputs/classification_report.json). After Pedestrians, the lowest are Dangerous curve to the right (0.82) and Double curve (0.83).
+
+![Confusion matrix](outputs/confusion_matrix.png)
+
+The final model trained for 16 epochs before early stopping. The tuned settings are in [`models/training_summary.json`](models/training_summary.json).
 
 ## Notes
 
